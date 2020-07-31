@@ -1,0 +1,2 @@
+from factory.wheel_component.spokes_factory import SpokesFactory
+from factory.wheel_component.tyre_factory import TyreFactory
